@@ -1,0 +1,3 @@
+create database PrimerParcialDb
+Go
+use PrimerParcialDb
